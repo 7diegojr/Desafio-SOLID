@@ -1,4 +1,4 @@
-namespace SOLID.LSP.Solução;
+namespace SOLID.LSP.Solucao;
 
 public interface ISoco
 {
@@ -25,8 +25,8 @@ public class SLutadorKickboxing : ISoco, IChute
 public class SLutadorBoxe : ISoco
 {
     public void Soco() { }
-    // Não implementa IChute, porque não é permitido chute no boxe
+    // Não implementa IChute, pois não é permitido chute no boxe
 }
 
-// Segue o princípio LSP, pois as 3 classes
-// conseguem substituir suas classes Pais
+/* Segue o princípio LSP, pois as 3 classes
+conseguem substituir suas classes Pais */

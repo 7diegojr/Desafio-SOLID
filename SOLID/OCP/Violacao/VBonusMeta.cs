@@ -1,4 +1,4 @@
-namespace SOLID.OCP.Violação;
+namespace SOLID.OCP.Violacao;
 
 public class VBonusMetaV1
 {

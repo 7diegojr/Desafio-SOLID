@@ -1,4 +1,4 @@
-namespace SOLID.SRP.Solução;
+namespace SOLID.SRP.Solucao;
 
 public class Proprietario
 {

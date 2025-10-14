@@ -1,4 +1,4 @@
-namespace SOLID.LSP.Violação;
+namespace SOLID.LSP.Violacao;
 
 public class VLutador
 {
@@ -24,5 +24,5 @@ public class VLutadorBoxe : VLutador
     // Erro: não é permitido chute no boxe
 }
 
-// Não segue o princípio LSP, pois a classe "VLutadorBoxe"
-// não substitui a classe Pai "VLutador"
+/* Não segue o princípio LSP, pois a classe "VLutadorBoxe"
+não substitui a classe Pai "VLutador" */

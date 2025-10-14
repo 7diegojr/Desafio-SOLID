@@ -1,4 +1,4 @@
-namespace SOLID.SRP.Violação;
+namespace SOLID.SRP.Violacao;
 
 public class Vendedor
 {
