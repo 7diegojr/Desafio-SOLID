@@ -21,7 +21,7 @@ public class VLutadorKickboxing : VLutador
 public class VLutadorBoxe : VLutador
 {
     public override Soco() { }
-    public override Chute() { } // Erro: não é permitido chute no boxe
+    // Erro: não é permitido chute no boxe
 }
 
 // Não segue o princípio LSP, pois a classe "VLutadorBoxe"
